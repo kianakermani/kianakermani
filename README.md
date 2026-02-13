@@ -6,7 +6,7 @@
 Skills & Tools:
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,jquery,react,ts,sass,tailwind,cs,dotnet,azure,visualstudio,vscode,vite"/>
+    <img src="https://skillicons.dev/icons?i=html,css,js,jquery,react,ts,bootstrap,sass,tailwind,cs,dotnet,azure,visualstudio,vscode,vite"/>
   </a>
 </p>
 
