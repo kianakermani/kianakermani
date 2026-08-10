@@ -13,7 +13,7 @@ Skills & Tools:
 
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=kianakermani&show_icons=true&theme=tokyonight" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kianakermani&theme=tokyonight" width="100%" />
 </p>
 
 
