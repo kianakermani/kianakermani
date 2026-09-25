@@ -1,6 +1,5 @@
 ### Hi there 👋 I'm Kiana
 - On a journey to become a Frontend Engineer 🚀
-- Learning C# and .NET step by step while building projects toward Full-Stack .NET development.
 
 
 Skills & Tools:
